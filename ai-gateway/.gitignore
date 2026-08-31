@@ -1,0 +1,7 @@
+target/
+*.class
+
+# Local runtime data (H2 file DB, encrypted secrets, etc.) — never commit
+data/
+*.enc
+*.key

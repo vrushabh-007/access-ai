@@ -1,0 +1,20 @@
+<svg width="340" height="88" viewBox="0 0 340 88" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="6" x2="82" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2452E8"/>
+      <stop offset="1" stop-color="#5B7FE0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mark -->
+  <rect x="4" y="4" width="80" height="80" rx="19" fill="url(#bg)"/>
+  <path d="M 26 66 L 41 24" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round" fill="none"/>
+  <path d="M 62 66 L 47 24" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round" fill="none"/>
+  <circle cx="44" cy="23.5" r="6.8" fill="#FFFFFF"/>
+
+  <!-- Wordmark -->
+  <text x="102" y="48" font-family="Inter, system-ui, -apple-system, sans-serif" font-weight="800"
+        font-size="32" fill="#121A33" letter-spacing="-0.5">Access AI</text>
+  <text x="103" y="66" font-family="Inter, system-ui, -apple-system, sans-serif" font-weight="600"
+        font-size="12.5" fill="#2452E8" letter-spacing="2.2">GATEWAY PLATFORM</text>
+</svg>

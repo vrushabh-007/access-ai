@@ -1,0 +1,15 @@
+<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="6" x2="94" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2452E8"/>
+      <stop offset="1" stop-color="#5B7FE0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="92" height="92" rx="22" fill="url(#bg)"/>
+
+  <!-- Two converging strokes forming an open "A" (access/gateway), bridged by a node (AI) -->
+  <path d="M 30 76 L 47 28" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M 70 76 L 53 28" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <circle cx="50" cy="27" r="8" fill="#FFFFFF"/>
+</svg>

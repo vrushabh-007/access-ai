@@ -1,0 +1,14 @@
+<svg width="220" height="56" viewBox="0 0 220 56" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="4" y1="4" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2452E8"/>
+      <stop offset="1" stop-color="#5B7FE0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="52" height="52" rx="13" fill="url(#bg)"/>
+  <path d="M 17 43 L 27 15" stroke="#FFFFFF" stroke-width="6.2" stroke-linecap="round" fill="none"/>
+  <path d="M 41 43 L 31 15" stroke="#FFFFFF" stroke-width="6.2" stroke-linecap="round" fill="none"/>
+  <circle cx="29" cy="14.5" r="4.4" fill="#FFFFFF"/>
+  <text x="68" y="35" font-family="Inter, system-ui, -apple-system, sans-serif" font-weight="800"
+        font-size="24" fill="#121A33" letter-spacing="-0.4">Access AI</text>
+</svg>
